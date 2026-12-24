@@ -1,2 +1,2 @@
-# -DATA-TRUST-RADAR
+DATA-TRUST-RADAR
 Intelligent Data Quality Monitoring System
